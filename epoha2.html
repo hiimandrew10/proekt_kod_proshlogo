@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Эра Ламп - Код Прошлого</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>ЭРА ЛАМПОВЫХ КОМПЬЮТЕРОВ</h1>
+        <p style="text-align: center; color: #00ffff; font-size: 14px;">1940-1950-е годы: гиганты на электронных лампах</p>
+        
+        <div class="menu">
+            <a href="index.html" class="button">Главная</a>
+            <a href="epoha1.html" class="button">Механические компьютеры</a>
+            <a href="epoha2.html" class="button">Эра ламп</a>
+            <a href="gallery.html" class="button">Галерея</a>
+            <a href="about.html" class="button">Об авторе</a>
+        </div>
+        
+        <h2>ENIAC - первый электронный компьютер</h2>
+        <p>> Годы работы: 1946-1955</p>
+        <p>> Вес: 27 тонн (как несколько слонов!)</p>
+        <p>> Размер: занимал целую комнату 167 м²</p>
+        <p>ENIAC использовался для расчетов баллистических траекторий</p>
+        
+        <div class="fact">
+            <p>> Факт: Для программирования ENIAC нужно было вручную переключать тысячи проводов!</p>
+        </div>
+        
+        <h2>Электронные лампы</h2>
+        <p>Эти компьютеры использовали вакуумные лампы вместо транзисторов</p>
+        <p>В компьютере ENIAC использовалось около 17 000 ламп!</p>
+        
+        <div class="highlight">
+            <p>> Проблема: Лампы часто перегорали. Иногда операторы проводили целые дни в поисках и замене сгоревших ламп!</p>
+        </div>
+        
+        <h2>Другие компьютеры этой эпохи</h2>
+        <p>Нажми на название компьютера, чтобы узнать о нем больше:</p>
+        
+        <p><span class="computer-link" onclick="openModal('colossus')">> Colossus</span> - британский компьютер для взлома немецких шифров</p>
+        <p><span class="computer-link" onclick="openModal('univac')">> UNIVAC I</span> - первый коммерческий компьютер в США</p>
+        <p><span class="computer-link" onclick="openModal('mark1')">> Mark I</span> - электромеханический компьютер длиной 17 метров</p>
+        
+        <!-- Модальные окна остаются без изменений -->
+        <div id="colossus" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('colossus')">&times;</span>
+                <h3>Colossus - Компьютер для взлома шифров</h3>
+                <div class="modal-info">
+                    <p><strong>Годы использования:</strong> 1943-1945</p>
+                    <p><strong>Страна:</strong> Великобритания</p>
+                    <p><strong>Назначение:</strong> Взлом немецких шифров "Лоренц"</p>
+                    <p><strong>Особенности:</strong> Использовал 1500 электронных ламп</p>
+                    <p><strong>Интересный факт:</strong> Существование Colossus хранилось в секрете до 1970-х годов!</p>
+                    <p><strong>Вклад:</strong> Помог сократить Вторую мировую войну на несколько лет</p>
+                </div>
+            </div>
+        </div>
+        
+        <div id="univac" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('univac')">&times;</span>
+                <h3>UNIVAC I - Первый коммерческий компьютер</h3>
+                <div class="modal-info">
+                    <p><strong>Год выпуска:</strong> 1951</p>
+                    <p><strong>Страна:</strong> США</p>
+                    <p><strong>Производитель:</strong> Remington Rand</p>
+                    <p><strong>Память:</strong> 1000 слов (12 символов каждое)</p>
+                    <p><strong>Скорость:</strong> 1905 операций в секунду</p>
+                    <p><strong>Исторический факт:</strong> UNIVAC I предсказал победу Эйзенхауэра на выборах 1952 года с точностью 1%!</p>
+                </div>
+            </div>
+        </div>
+        
+        <div id="mark1" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('mark1')">&times;</span>
+                <h3>Mark I - Электромеханический гигант</h3>
+                <div class="modal-info">
+                    <p><strong>Годы работы:</strong> 1944-1959</p>
+                    <p><strong>Размеры:</strong> Длина 17 м, высота 2.5 м, вес 4.5 тонны</p>
+                    <p><strong>Тип:</strong> Электромеханический (реле)</p>
+                    <p><strong>Память:</strong> 72 слова по 23 десятичные цифры</p>
+                    <p><strong>Скорость:</strong> 3 операции сложения в секунду</p>
+                    <p><strong>Известность:</strong> Работал с Говардом Эйкеном и Грейс Хоппер - пионерами программирования</p>
+                </div>
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 40px;">
+            <a href="epoha1.html" class="button">← Назад</a>
+            <a href="gallery.html" class="button">Далее: Галерея →</a>
+        </div>
+    </div>
+
+    <script>
+        function openModal(modalId) {
+            document.getElementById(modalId).style.display = 'block';
+        }
+        
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = 'none';
+        }
+        
+        window.onclick = function(event) {
+            var modals = document.getElementsByClassName('modal');
+            for (var i = 0; i < modals.length; i++) {
+                if (event.target == modals[i]) {
+                    modals[i].style.display = 'none';
+                }
+            }
+        }
+    </script>
+</body>
+</html>
