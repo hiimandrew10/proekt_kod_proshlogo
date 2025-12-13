@@ -5,40 +5,381 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>КОД ПРОШЛОГО</h1>
-        <p style="text-align: center; color: #00ffff; font-size: 14px;">Путешествие по истории компьютеров</p>
-        
-        <div class="menu">
-            <a href="index.html" class="button">Главная</a>
-            <a href="epoha1.html" class="button">Механические компьютеры</a>
-            <a href="epoha2.html" class="button">Эра ламп</a>
-            <a href="gallery.html" class="button">Галерея</a>
-            <a href="about.html" class="button">Об авторе</a>
+    <!-- Панель навигации -->
+    <nav class="main-nav">
+        <a href="#home" class="nav-button">Главная</a>
+        <a href="#mechanical" class="nav-button">Механические компьютеры</a>
+        <a href="#lamp-era" class="nav-button">Эра ламп</a>
+        <a href="#gallery" class="nav-button">Галерея</a>
+        <a href="#about" class="nav-button">Об авторе</a>
+    </nav>
+
+    <!-- Секция Главная -->
+    <section id="home" class="page-section">
+        <div class="container">
+            <h1>КОД ПРОШЛОГО</h1>
+            <p style="text-align: center; color: #00ffff; font-size: 14px;">Путешествие по истории компьютеров</p>
+            
+            <h2>Добро пожаловать в историю!</h2>
+            <p>Этот сайт - настоящая машина времени. От первых механических устройств до современных суперкомпьютеров.</p>
+            
+            <div class="fact">
+                <p>> Первый компьютер ENIAC весил 27 тонн и занимал целую комнату!</p>
+            </div>
+            
+            <h2>Этапы развития компьютеров:</h2>
+            <p>> Механические компьютеры - шестеренки и рычаги</p>
+            <p>> Эра ламп - компьютеры-гиганты</p>
+            
+            <h2>Другие разделы:</h2>
+            <p>> Галерея - фотографии исторических компьютеров</p>
+            <p>> Об авторе - информация о создателе сайта</p>
+            
+            <div class="highlight">
+                <p>> Совет: Начни с раздела "Механические компьютеры" чтобы увидеть, с чего всё начиналось!</p>
+            </div>
+            
+            <div class="scroll-hint">
+                <p>↓ Листайте вниз чтобы продолжить путешествие ↓</p>
+            </div>
         </div>
-        
-        <h2>Добро пожаловать в историю!</h2>
-        <p>Этот сайт - настоящая машина времени. От первых механических устройств до современных суперкомпьютеров.</p>
-        
-        <div class="fact">
-            <p>> Первый компьютер ENIAC весил 27 тонн и занимал целую комнату!</p>
+    </section>
+
+    <!-- Секция Механические компьютеры -->
+    <section id="mechanical" class="page-section">
+        <div class="container">
+            <h1>МЕХАНИЧЕСКИЕ КОМПЬЮТЕРЫ</h1>
+            <p style="text-align: center; color: #00ffff; font-size: 14px;">XVII - XIX века: эпоха шестеренок и рычагов</p>
+            
+            <h2>Абак (Счеты)</h2>
+            <p>Первый "компьютер" в истории - обычные счеты!</p>
+            <p>Возраст: более 5000 лет</p>
+            <p>Не требует батареек и никогда не "зависает"</p>
+            
+            <div class="fact">
+                <p>> Факт: Подобные счеты использовались в Древнем Риме, Греции, Китае</p>
+            </div>
+            
+            <h2>Аналитическая машина Бэббиджа</h2>
+            <p>1837 год: прообраз современного компьютера</p>
+            <p>Имела "процессор" (Мельница) и "память" (Склад)</p>
+            <p>Так и не была построена при жизни изобретателя</p>
+            
+            <div class="highlight">
+                <p>> Знаешь ли ты? В 1991 году в Лондоне построили Аналитическую машину по чертежам Бэббиджа, и она работала!</p>
+            </div>
         </div>
-        
-        <h2>Этапы развития компьютеров:</h2>
-        <p>> Механические компьютеры - шестеренки и рычаги</p>
-        <p>> Эра ламп - компьютеры-гиганты</p>
-        
-        <h2>Другие разделы:</h2>
-        <p>> Галерея - фотографии исторических компьютеров</p>
-        <p>> Об авторе - информация о создателе сайта</p>
-        
-        <div class="highlight">
-            <p>> Совет: Начни с раздела "Механические компьютеры" чтобы увидеть, с чего всё начиналось!</p>
+    </section>
+
+    <!-- Секция Эра ламп -->
+    <section id="lamp-era" class="page-section">
+        <div class="container">
+            <h1>ЭРА ЛАМПОВЫХ КОМПЬЮТЕРОВ</h1>
+            <p style="text-align: center; color: #00ffff; font-size: 14px;">1940-1950-е годы: гиганты на электронных лампах</p>
+            
+            <h2>ENIAC - первый электронный компьютер</h2>
+            <p>> Годы работы: 1946-1955</p>
+            <p>> Вес: 27 тонн (как несколько слонов!)</p>
+            <p>> Размер: занимал целую комнату 167 м²</p>
+            <p>ENIAC использовался для расчетов баллистических траекторий</p>
+            
+            <div class="fact">
+                <p>> Факт: Для программирования ENIAC нужно было вручную переключать тысячи проводов!</p>
+            </div>
+            
+            <h2>Электронные лампы</h2>
+            <p>Эти компьютеры использовали вакуумные лампы вместо транзисторов</p>
+            <p>В компьютере ENIAC использовалось около 17 000 ламп!</p>
+            
+            <div class="highlight">
+                <p>> Проблема: Лампы часто перегорали. Иногда операторы проводили целые дни в поисках и замене сгоревших ламп!</p>
+            </div>
+
+            <h2>Другие компьютеры этой эпохи</h2>
+            <p>Нажми на название компьютера, чтобы узнать о нем больше:</p>
+            
+            <p><span class="computer-link" onclick="openModal('colossus')">> Colossus</span> - британский компьютер для взлома немецких шифров</p>
+            <p><span class="computer-link" onclick="openModal('univac')">> UNIVAC I</span> - первый коммерческий компьютер в США</p>
+            <p><span class="computer-link" onclick="openModal('mark1')">> Mark I</span> - электромеханический компьютер длиной 17 метров</p>
+            <p><span class="computer-link" onclick="openModal('edvac')">> EDVAC</span> - первый компьютер с хранимой программой</p>
+            <p><span class="computer-link" onclick="openModal('whirlwind')">> Whirlwind</span> - компьютер для системы ПВО США</p>
         </div>
-        
-        <div style="text-align: center; margin-top: 40px;">
-            <a href="epoha1.html" class="button" style="font-size: 12px; padding: 15px 30px;">Начать путешествие →</a>
+    </section>
+
+    <!-- Секция Галерея -->
+    <section id="gallery" class="page-section">
+        <div class="container">
+            <h1>ГАЛЕРЕЯ ИСТОРИЧЕСКИХ КОМПЬЮТЕРОВ</h1>
+            <p style="text-align: center; color: #00ffff; font-size: 14px;">Визуальное путешествие по эволюции вычислительной техники</p>
+
+            <h2>Механические компьютеры</h2>
+            
+            <div class="gallery-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Abacus_actually_in_use_at_kimono_shop_in_Otaru.jpg/640px-Abacus_actually_in_use_at_kimono_shop_in_Otaru.jpg" alt="Абак" class="gallery-image">
+                <p><strong>Абак</strong> - первые счеты, возраст более 5000 лет. Использовались в Древнем Риме, Греции, Китае и других цивилизациях.</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Charles_Babbage_Machine_%2812843592185%29.jpg/640px-Charles_Babbage_Machine_%2812843592185%29.jpg" alt="Разностная машина Бэббиджа" class="gallery-image">
+                <p><strong>Разностная машина Бэббиджа</strong> (1822) - первое автоматическое вычислительное устройство. Могла вычислять полиномы до 7-й степени.</p>
+            </div>
+
+            <h2>Эра ламповых компьютеров</h2>
+            
+            <div class="gallery-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg/1280px-Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg" alt="ENIAC" class="gallery-image">
+                <p><strong>ENIAC</strong> (1946) - первый электронный компьютер общего назначения. Вес: 27 тонн, размер: 167 м², 17 000 электронных ламп.</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/UNIVAC_I_Factronic.jpg/640px-UNIVAC_I_Factronic.jpg" alt="UNIVAC I" class="gallery-image">
+                <p><strong>UNIVAC I</strong> (1951) - первый коммерческий компьютер в США. Использовался для предсказания результатов выборов.</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Aiken-IBM_Automatic_Sequence_Controlled_Calculator.jpg/640px-Aiken-IBM_Automatic_Sequence_Controlled_Calculator.jpg" alt="Harvard Mark I" class="gallery-image">
+                <p><strong>Harvard Mark I</strong> (1944) - электромеханический компьютер длиной 17 метров. Работал с первыми программистами Грейс Хоппер и Говардом Эйкеном.</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Colossus_%2849759983957%29.jpg/640px-Colossus_%2849759983957%29.jpg" alt="Colossus" class="gallery-image">
+                <p><strong>Colossus</strong> (1943) - британский компьютер для взлома немецких шифров. Существование хранилось в секрете до 1970-х годов.</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Whirlwind_1_%282103090140%29.jpg/640px-Whirlwind_1_%282103090140%29.jpg" alt="Whirlwind" class="gallery-image">
+                <p><strong>Whirlwind</strong> (1951) - компьютер для системы ПВО США. Первый компьютер с работой в реальном времени.</p>
+            </div>
+
+            <div class="fact">
+                <p>> Все компьютеры в галерее представлены в нашем проекте с подробными описаниями!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция Об авторе -->
+    <section id="about" class="page-section">
+        <div class="container">
+            <h1>ОБ АВТОРЕ</h1>
+            <p style="text-align: center; color: #00ffff; font-size: 14px;">Создатель проекта "Код Прошлого"</p>
+
+            <div class="author-card">
+                <!-- Замени эту ссылку на свое фото -->
+                <div class="author-info">
+                    <h2>Привет! Меня зовут Андрей</h2>
+                    <p>Я ученик 7 класса и это мой первый веб-проект!</p>
+                </div>
+            </div>
+
+            <h2>О проекте</h2>
+            <p>Этот сайт создан как путешествие по истории компьютеров. Я хотел показать, как от простых механических устройств человечество пришло к мощным современным компьютерам.</p>
+
+            <div class="fact">
+                <p>> Больше всего меня поразило, что первый компьютер ENIAC весил 27 тонн - как целый грузовик!</p>
+            </div>
+
+            <h2>Почему я выбрал эту тему?</h2>
+            <p>Мне всегда было интересно, как работают компьютеры и с чего всё начиналось. Создавая этот сайт, я сам узнал много нового о истории технологий.</p>
+
+            <h2>Что я использовал для создания сайта:</h2>
+            <p>> HTML - для структуры сайта</p>
+            <p>> CSS - для стилей и дизайна</p>
+            <p>> JavaScript - для интерактивных элементов</p>
+
+            <div class="highlight">
+                <p>> Этот проект помог мне научиться основам веб-разработки и понять, как создаются сайты!</p>
+            </div>
+
+            <h2>Мои планы на будущее</h2>
+            <p>Хочу развивать этот проект дальше, добавить больше эпох и интерактивных элементов. Возможно, даже создать небольшую игру про историю компьютеров!</p>
+        </div>
+    </section>
+
+    <!-- Модальные окна для компьютеров -->
+    <div id="colossus" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('colossus')">&times;</span>
+            <h3>COLOSSUS - КОМПЬЮТЕР ДЛЯ ВЗЛОМА ШИФРОВ</h3>
+            <div class="modal-info">
+                <p><strong>Годы использования:</strong> 1943-1945</p>
+                <p><strong>Страна:</strong> Великобритания</p>
+                <p><strong>Создатель:</strong> Томми Флауэрс</p>
+                <p><strong>Назначение:</strong> Взлом немецких шифров "Лоренц"</p>
+                <p><strong>Технические характеристики:</strong> 1500 электронных ламп, скорость 5000 символов в секунду</p>
+                <p><strong>Размер:</strong> Занимал несколько комнат в Блетчли-парк</p>
+                <p><strong>Инновации:</strong> Первое полностью электронное программируемое вычислительное устройство</p>
+                <p><strong>Секретность:</strong> Существование Colossus хранилось в строжайшем секрете до 1970-х годов</p>
+                <p><strong>Историческое значение:</strong> Помог расшифровать переговоры высшего немецкого командования</p>
+                <p><strong>Вклад в победу:</strong> По оценкам историков, сократил Вторую мировую войну на несколько лет</p>
+                <p><strong>Интересный факт:</strong> После войны Черчилль приказал уничтожить все 10 компьютеров Colossus чтобы сохранить секретность</p>
+            </div>
         </div>
     </div>
+
+    <div id="univac" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('univac')">&times;</span>
+            <h3>UNIVAC I - ПЕРВЫЙ КОММЕРЧЕСКИЙ КОМПЬЮТЕР</h3>
+            <div class="modal-info">
+                <p><strong>Год выпуска:</strong> 1951</p>
+                <p><strong>Страна:</strong> США</p>
+                <p><strong>Производитель:</strong> Remington Rand</p>
+                <p><strong>Стоимость:</strong> $1,250,000 (около $13 млн сегодня)</p>
+                <p><strong>Память:</strong> 1000 слов по 12 символов</p>
+                <p><strong>Скорость:</strong> 1905 операций в секунду</p>
+                <p><strong>Вес:</strong> 13 тонн</p>
+                <p><strong>Потребление энергии:</strong> 125 кВт</p>
+                <p><strong>Первое применение:</strong> Бюро переписи населения США</p>
+                <p><strong>Исторический факт:</strong> UNIVAC I предсказал победу Эйзенхауэра на выборах 1952 года с точностью 1%!</p>
+                <p><strong>Наследие:</strong> Продано 46 экземпляров, начал эру коммерческих вычислений</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="mark1" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('mark1')">&times;</span>
+            <h3>HARVARD MARK I - ЭЛЕКТРОМЕХАНИЧЕСКИЙ ГИГАНТ</h3>
+            <div class="modal-info">
+                <p><strong>Годы работы:</strong> 1944-1959</p>
+                <p><strong>Размеры:</strong> Длина 17 м, высота 2.5 м, глубина 0.6 м</p>
+                <p><strong>Вес:</strong> 4.5 тонны</p>
+                <p><strong>Тип:</strong> Электромеханический (реле и шестерни)</p>
+                <p><strong>Память:</strong> 72 слова по 23 десятичные цифры</p>
+                <p><strong>Скорость:</strong> 3 операции сложения в секунду, умножение за 6 секунд</p>
+                <p><strong>Составные части:</strong> 750,000 деталей, 500 миль проводов</p>
+                <p><strong>Программирование:</strong> Перфолента, программировался вручную</p>
+                <p><strong>Знаменитые программисты:</strong> Грейс Хоппер (создала первый компилятор), Говард Эйкен</p>
+                <p><strong>Применение:</strong> Баллистические расчеты для ВМС США</p>
+                <p><strong>Интересный факт:</strong> Работал так громко, что операторы общались языком жестов</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="edvac" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('edvac')">&times;</span>
+            <h3>EDVAC - ПЕРВЫЙ С ХРАНИМОЙ ПРОГРАММОЙ</h3>
+            <div class="modal-info">
+                <p><strong>Годы работы:</strong> 1949-1961</p>
+                <p><strong>Разработчик:</strong> Джон фон Нейман</p>
+                <p><strong>Инновация:</strong> Первая архитектура с хранимой программой</p>
+                <p><strong>Память:</strong> Ртутные линии задержки (1024 слова)</p>
+                <p><strong>Скорость:</strong> Сложение за 864 микросекунды</p>
+                <p><strong>Размер:</strong> 45.5 м², вес 7.8 тонн</p>
+                <p><strong>Система счисления:</strong> Двоичная (вместо десятичной как у ENIAC)</p>
+                <p><strong>Значение:</strong> Архитектура фон Неймана стала основой для всех современных компьютеров</p>
+                <p><strong>Отличие от ENIAC:</strong> Программы хранились в памяти, а не задавались переключателями</p>
+                <p><strong>Применение:</strong> Научные расчеты для Армии США</p>
+                <p><strong>Интересный факт:</strong> Работал так надежно, что часто функционировал по 20 часов в сутки без сбоев</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="whirlwind" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('whirlwind')">&times;</span>
+            <h3>WHIRLWIND - КОМПЬЮТЕР ДЛЯ ПВО</h3>
+            <div class="modal-info">
+                <p><strong>Годы работы:</strong> 1951-1959</p>
+                <p><strong>Назначение:</strong> Система противовоздушной обороны США</p>
+                <p><strong>Инновация:</strong> Первый компьютер с работой в реальном времени</p>
+                <p><strong>Память:</strong> Магнитные сердечники (впервые в истории)</p>
+                <p><strong>Скорость:</strong> 20,000 операций в секунду</p>
+                <p><strong>Размер:</strong> Занимал целое здание в MIT</p>
+                <p><strong>Дисплей:</strong> Первый векторный дисплей для вывода графики</p>
+                <p><strong>Надежность:</strong> Среднее время между сбоями - 10 часов</p>
+                <p><strong>Наследие:</strong> Прямой предшественник компьютеров для системы ПВО NORAD</p>
+                <p><strong>Разработчики:</strong> 175 человек, бюджет $4.5 млн (около $50 млн сегодня)</p>
+                <p><strong>Интересный факт:</strong> Использовался для моделирования полетов и тренировки пилотов</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Плавная прокрутка к секциям
+        document.querySelectorAll('.nav-button').forEach(button => {
+            button.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                const targetSection = document.getElementById(targetId);
+                
+                window.scrollTo({
+                    top: targetSection.offsetTop,
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Подсветка активной секции в навигации
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('.page-section');
+            const navButtons = document.querySelectorAll('.nav-button');
+            
+            let currentSection = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= sectionTop - 200) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+            
+            navButtons.forEach(button => {
+                button.classList.remove('active');
+                if (button.getAttribute('href').substring(1) === currentSection) {
+                    button.classList.add('active');
+                }
+            });
+        });
+
+        // Функции для плавных модальных окон
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            modal.style.display = 'block';
+            
+            // Запускаем анимацию после отображения
+            setTimeout(() => {
+                modal.classList.add('show');
+            }, 10);
+            
+            // Блокируем прокрутку основного контента
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            modal.classList.remove('show');
+            
+            // Ждем окончания анимации и скрываем
+            setTimeout(() => {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }, 400);
+        }
+        
+        // Закрытие модальных окон при клике вне их
+        window.onclick = function(event) {
+            const modals = document.getElementsByClassName('modal');
+            for (let i = 0; i < modals.length; i++) {
+                if (event.target === modals[i]) {
+                    closeModal(modals[i].id);
+                }
+            }
+        }
+        
+        // Закрытие модальных окон клавишей ESC
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                const modals = document.getElementsByClassName('modal');
+                for (let i = 0; i < modals.length; i++) {
+                    if (modals[i].style.display === 'block') {
+                        closeModal(modals[i].id);
+                    }
+                }
+            }
+        });
+    </script>
 </body>
 </html>
